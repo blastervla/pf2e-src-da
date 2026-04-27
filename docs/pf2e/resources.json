@@ -1,0 +1,2212 @@
+{
+  "resources": [
+    {
+      "id": "feat_entity_s_strike__da_",
+      "name": "Entity's Strike",
+      "path": "resources/feat_entity_s_strike_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_malleable_mental_forge__da_",
+      "name": "Malleable Mental Forge",
+      "path": "resources/feat_malleable_mental_forge_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_all_in_your_head__da_",
+      "name": "All in Your Head",
+      "path": "resources/feat_all_in_your_head_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_pact_of_fey_glamour__da_",
+      "name": "Pact of Fey Glamour",
+      "path": "resources/feat_pact_of_fey_glamour_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_sacral_monarch__da_",
+      "name": "Sacral Monarch",
+      "path": "resources/feat_sacral_monarch_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_deepest_wellspring__da_",
+      "name": "Deepest Wellspring",
+      "path": "resources/feat_deepest_wellspring_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "old_tillimaquin__da_",
+      "name": "Old Tillimaquin",
+      "path": "resources/item_old_tillimaquin_da.rpg",
+      "updated_at": "2026-04-20T18:19:33.840126+00:00"
+    },
+    {
+      "id": "wind_whispers__da_",
+      "name": "Wind Whispers",
+      "path": "resources/spell_wind_whispers_da.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "summon_irii__da_",
+      "name": "Summon Irii",
+      "path": "resources/spell_summon_irii_da.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_blasting_beams__da_",
+      "name": "Blasting Beams",
+      "path": "resources/feat_blasting_beams_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_dormant_eruption__da_",
+      "name": "Dormant Eruption",
+      "path": "resources/feat_dormant_eruption_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_dark_persona_s_presence__da_",
+      "name": "Dark Persona's Presence",
+      "path": "resources/feat_dark_persona_s_presence_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_gift_of_the_hoard__da_",
+      "name": "Gift of the Hoard",
+      "path": "resources/feat_gift_of_the_hoard_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_reflective_pocket__da_",
+      "name": "Reflective Pocket",
+      "path": "resources/feat_reflective_pocket_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "key_to_the_stomach__da_",
+      "name": "Key to the Stomach",
+      "path": "resources/item_key_to_the_stomach_da.rpg",
+      "updated_at": "2026-04-20T18:19:33.838911+00:00"
+    },
+    {
+      "id": "time_sense__da_",
+      "name": "Time Sense",
+      "path": "resources/spell_time_sense_da.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "self_emptying_pocket__da_",
+      "name": "Self-Emptying Pocket",
+      "path": "resources/item_self_emptying_pocket_da.rpg",
+      "updated_at": "2026-04-20T18:19:33.841692+00:00"
+    },
+    {
+      "id": "feat_combat_premonition__da_",
+      "name": "Combat Premonition",
+      "path": "resources/feat_combat_premonition_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "empty_pack__da_",
+      "name": "Empty Pack",
+      "path": "resources/spell_empty_pack_da.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_steal_time__da_",
+      "name": "Steal Time",
+      "path": "resources/feat_steal_time_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_shatter_space__da_",
+      "name": "Shatter Space",
+      "path": "resources/feat_shatter_space_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_turn_back_the_clock__da_",
+      "name": "Turn Back the Clock",
+      "path": "resources/feat_turn_back_the_clock_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_purge_of_moments__da_",
+      "name": "Purge of Moments",
+      "path": "resources/feat_purge_of_moments_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_haunt_ingenuity__da_",
+      "name": "Haunt Ingenuity",
+      "path": "resources/feat_haunt_ingenuity_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "thaumaturge__da_",
+      "name": "Thaumaturge",
+      "path": "resources/class_thaumaturge_da.rpg",
+      "updated_at": "2026-04-21T01:03:25.850904"
+    },
+    {
+      "id": "feat_timeline_splitting_spell__da_",
+      "name": "Timeline-Splitting Spell",
+      "path": "resources/feat_timeline_splitting_spell_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "rose_of_loves_lost__da_",
+      "name": "Rose of Loves Lost",
+      "path": "resources/item_rose_of_loves_lost_da.rpg",
+      "updated_at": "2026-04-20T18:19:33.841067+00:00"
+    },
+    {
+      "id": "feat_dream_logic__da_",
+      "name": "Dream Logic",
+      "path": "resources/feat_dream_logic_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_grand_scroll_esoterica__da_",
+      "name": "Grand Scroll Esoterica",
+      "path": "resources/feat_grand_scroll_esoterica_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "mother_mitera__da_",
+      "name": "Mother Mitera",
+      "path": "resources/monster_mother_mitera_da.rpg",
+      "updated_at": "2026-04-15T14:13:03.110520"
+    },
+    {
+      "id": "morass_of_ages__da_",
+      "name": "Morass of Ages",
+      "path": "resources/spell_morass_of_ages_da.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_change_of_face__da_",
+      "name": "Change of Face",
+      "path": "resources/feat_change_of_face_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_share_burden__da_",
+      "name": "Share Burden",
+      "path": "resources/feat_share_burden_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_divine_disharmony__da_",
+      "name": "Divine Disharmony",
+      "path": "resources/feat_divine_disharmony_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "rally_point__da_",
+      "name": "Rally Point",
+      "path": "resources/spell_rally_point_da.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_share_weakness__da_",
+      "name": "Share Weakness",
+      "path": "resources/feat_share_weakness_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_call_implement__da_",
+      "name": "Call Implement",
+      "path": "resources/feat_call_implement_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_chronoskimmer_dedication__da_",
+      "name": "Chronoskimmer Dedication",
+      "path": "resources/feat_chronoskimmer_dedication_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_mistaken_identity__da_",
+      "name": "Mistaken Identity",
+      "path": "resources/feat_mistaken_identity_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_psychic_rapport__da_",
+      "name": "Psychic Rapport",
+      "path": "resources/feat_psychic_rapport_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_twin_weakness__da_",
+      "name": "Twin Weakness",
+      "path": "resources/feat_twin_weakness_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "temporal_distortion__da_",
+      "name": "Temporal Distortion",
+      "path": "resources/spell_temporal_distortion_da.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_constant_levitation__da_",
+      "name": "Constant Levitation",
+      "path": "resources/feat_constant_levitation_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_reversing_charge__da_",
+      "name": "Reversing Charge",
+      "path": "resources/feat_reversing_charge_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "over_the_coals__da_",
+      "name": "Over the Coals",
+      "path": "resources/spell_over_the_coals_da.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_violent_unleash__da_",
+      "name": "Violent Unleash",
+      "path": "resources/feat_violent_unleash_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_vision_of_foresight__da_",
+      "name": "Vision of Foresight",
+      "path": "resources/feat_vision_of_foresight_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_siphon_life__da_",
+      "name": "Siphon Life",
+      "path": "resources/feat_siphon_life_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "sea_of_thought__da_",
+      "name": "Sea of Thought",
+      "path": "resources/spell_sea_of_thought_da.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_eerie_flicker__da_",
+      "name": "Eerie Flicker",
+      "path": "resources/feat_eerie_flicker_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_counter_thought__da_",
+      "name": "Counter Thought",
+      "path": "resources/feat_counter_thought_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_implement_s_flight__da_",
+      "name": "Implement's Flight",
+      "path": "resources/feat_implement_s_flight_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_talisman_esoterica__da_",
+      "name": "Talisman Esoterica",
+      "path": "resources/feat_talisman_esoterica_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_warp_likeness__da_",
+      "name": "Warp Likeness",
+      "path": "resources/feat_warp_likeness_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "gift_of_the_poisoned_heart__da_",
+      "name": "Gift of the Poisoned Heart",
+      "path": "resources/item_gift_of_the_poisoned_heart_da.rpg",
+      "updated_at": "2026-04-20T18:19:33.836856+00:00"
+    },
+    {
+      "id": "legacy_of_the_hammer__da_",
+      "name": "Legacy of the Hammer",
+      "path": "resources/background_legacy_of_the_hammer_da.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "isolation__da_",
+      "name": "Isolation",
+      "path": "resources/spell_isolation_da.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_seven_part_link__da_",
+      "name": "Seven-Part Link",
+      "path": "resources/feat_seven_part_link_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_cursed_effigy__da_",
+      "name": "Cursed Effigy",
+      "path": "resources/feat_cursed_effigy_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "hologram_cage__da_",
+      "name": "Hologram Cage",
+      "path": "resources/spell_hologram_cage_da.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_cantrip_expansion__da_psychic_",
+      "name": "Cantrip Expansion",
+      "path": "resources/feat_cantrip_expansion_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_walk_on_the_wind__da_",
+      "name": "Walk on the Wind",
+      "path": "resources/feat_walk_on_the_wind_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_duel_spell_advantage__da_",
+      "name": "Duel Spell Advantage",
+      "path": "resources/feat_duel_spell_advantage_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "swirling_sand__da_",
+      "name": "Swirling Sand",
+      "path": "resources/item_swirling_sand_da.rpg",
+      "updated_at": "2026-04-20T18:19:33.843731+00:00"
+    },
+    {
+      "id": "feat_mental_balm__da_",
+      "name": "Mental Balm",
+      "path": "resources/feat_mental_balm_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_sixth_sense__da_",
+      "name": "Sixth Sense",
+      "path": "resources/feat_sixth_sense_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_advanced_runic_mind_smithing__da_",
+      "name": "Advanced Runic Mind-Smithing",
+      "path": "resources/feat_advanced_runic_mind_smithing_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_homing_beacon__da_",
+      "name": "Homing Beacon",
+      "path": "resources/feat_homing_beacon_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_redirect_attention__da_",
+      "name": "Redirect Attention",
+      "path": "resources/feat_redirect_attention_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "awaken_entropy__da_",
+      "name": "Awaken Entropy",
+      "path": "resources/spell_awaken_entropy_da.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_infiltrate_dream__da_",
+      "name": "Infiltrate Dream",
+      "path": "resources/feat_infiltrate_dream_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_read_psychometric_resonance__da_",
+      "name": "Read Psychometric Resonance",
+      "path": "resources/feat_read_psychometric_resonance_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_escape_timeline__da_",
+      "name": "Escape Timeline",
+      "path": "resources/feat_escape_timeline_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_root_to_life__da_",
+      "name": "Root to Life",
+      "path": "resources/feat_root_to_life_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_basic_psychic_spellcasting__da_",
+      "name": "Basic Psychic Spellcasting",
+      "path": "resources/feat_basic_psychic_spellcasting_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_space_time_shift__da_",
+      "name": "Space-Time Shift",
+      "path": "resources/feat_space_time_shift_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_expert_psychic_spellcasting__da_",
+      "name": "Expert Psychic Spellcasting",
+      "path": "resources/feat_expert_psychic_spellcasting_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "wordsmith__da_",
+      "name": "Wordsmith",
+      "path": "resources/spell_wordsmith_da.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_trespass_teleportation__da_",
+      "name": "Trespass Teleportation",
+      "path": "resources/feat_trespass_teleportation_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "dancing_blade__da_",
+      "name": "Dancing Blade",
+      "path": "resources/spell_dancing_blade_da.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "chronoskimmer__da_",
+      "name": "Chronoskimmer",
+      "path": "resources/archetype_chronoskimmer_da.rpg",
+      "updated_at": "2026-04-20T18:20:02.406153+00:00"
+    },
+    {
+      "id": "feat_incredible_familiar__da_thaumaturge_",
+      "name": "Incredible Familiar",
+      "path": "resources/feat_incredible_familiar_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "horn_of_the_aoyin__da_",
+      "name": "Horn of the Aoyin",
+      "path": "resources/item_horn_of_the_aoyin_da.rpg",
+      "updated_at": "2026-04-20T18:19:33.838592+00:00"
+    },
+    {
+      "id": "kinetic_ram__da_",
+      "name": "Kinetic Ram",
+      "path": "resources/spell_kinetic_ram_da.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_counter_curse__da_",
+      "name": "Counter Curse",
+      "path": "resources/feat_counter_curse_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "telekinetic_rend__da_",
+      "name": "Telekinetic Rend",
+      "path": "resources/spell_telekinetic_rend_da.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_scour_the_library__da_",
+      "name": "Scour the Library",
+      "path": "resources/feat_scour_the_library_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_basic_thaumaturgy__da_",
+      "name": "Basic Thaumaturgy",
+      "path": "resources/feat_basic_thaumaturgy_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_progenitor_lore__da_",
+      "name": "Progenitor Lore",
+      "path": "resources/feat_progenitor_lore_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "quicken_time__da_",
+      "name": "Quicken Time",
+      "path": "resources/spell_quicken_time_da.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_eerie_environs__da_",
+      "name": "Eerie Environs",
+      "path": "resources/feat_eerie_environs_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_parallel_breakthrough__da_",
+      "name": "Parallel Breakthrough",
+      "path": "resources/feat_parallel_breakthrough_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_mind_over_matter__da_",
+      "name": "Mind over Matter",
+      "path": "resources/feat_mind_over_matter_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "hand_hewed_face__da_",
+      "name": "Hand-Hewed Face",
+      "path": "resources/item_hand_hewed_face_da.rpg",
+      "updated_at": "2026-04-20T18:19:33.837774+00:00"
+    },
+    {
+      "id": "chimera_thread__da_",
+      "name": "Chimera Thread",
+      "path": "resources/item_chimera_thread_da.rpg",
+      "updated_at": "2026-04-20T18:19:33.833648+00:00"
+    },
+    {
+      "id": "omnidirectional_scan__da_",
+      "name": "Omnidirectional Scan",
+      "path": "resources/spell_omnidirectional_scan_da.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_fey_s_trickery__da_",
+      "name": "Fey's Trickery",
+      "path": "resources/feat_fey_s_trickery_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_sever_magic__da_",
+      "name": "Sever Magic",
+      "path": "resources/feat_sever_magic_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_aura_sight__da_",
+      "name": "Aura Sight",
+      "path": "resources/feat_aura_sight_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_advanced_thoughtform__da_",
+      "name": "Advanced Thoughtform",
+      "path": "resources/feat_advanced_thoughtform_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_psi_burst__da_",
+      "name": "Psi Burst",
+      "path": "resources/feat_psi_burst_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_tectonic_stomp__da_",
+      "name": "Tectonic Stomp",
+      "path": "resources/feat_tectonic_stomp_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_implement_s_assault__da_",
+      "name": "Implement's Assault",
+      "path": "resources/feat_implement_s_assault_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "false_nature__da_",
+      "name": "False Nature",
+      "path": "resources/spell_false_nature_da.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_steady_spellcasting__da_",
+      "name": "Steady Spellcasting",
+      "path": "resources/feat_steady_spellcasting_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_brain_drain__da_",
+      "name": "Brain Drain",
+      "path": "resources/feat_brain_drain_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_advanced_thaumaturgy__da_",
+      "name": "Advanced Thaumaturgy",
+      "path": "resources/feat_advanced_thaumaturgy_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_deep_roots__da_",
+      "name": "Deep Roots",
+      "path": "resources/feat_deep_roots_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "psychic__da_",
+      "name": "Psychic",
+      "path": "resources/class_psychic_da.rpg",
+      "updated_at": "2026-04-21T01:03:25.850904"
+    },
+    {
+      "id": "feat_reset_the_past__da_",
+      "name": "Reset the Past",
+      "path": "resources/feat_reset_the_past_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_borrow_memories__da_",
+      "name": "Borrow Memories",
+      "path": "resources/feat_borrow_memories_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "time_mage__da_",
+      "name": "Time Mage",
+      "path": "resources/archetype_time_mage_da.rpg",
+      "updated_at": "2026-04-20T18:20:02.406153+00:00"
+    },
+    {
+      "id": "glimpse_weakness__da_",
+      "name": "Glimpse Weakness",
+      "path": "resources/spell_glimpse_weakness_da.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_breached_defenses__da_",
+      "name": "Breached Defenses",
+      "path": "resources/feat_breached_defenses_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "cloak_of_the_false_foe__da_",
+      "name": "Cloak of the False Foe",
+      "path": "resources/item_cloak_of_the_false_foe_da.rpg",
+      "updated_at": "2026-04-20T18:19:33.834092+00:00"
+    },
+    {
+      "id": "feat_what_could_have_been__da_",
+      "name": "What Could Have Been",
+      "path": "resources/feat_what_could_have_been_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "forgetful_drops__da_",
+      "name": "Forgetful Drops",
+      "path": "resources/item_forgetful_drops_da.rpg",
+      "updated_at": "2026-04-20T18:19:33.836517+00:00"
+    },
+    {
+      "id": "feat_ancestral_mind__da_",
+      "name": "Ancestral Mind",
+      "path": "resources/feat_ancestral_mind_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "sampling_ammunition__da_",
+      "name": "Sampling Ammunition",
+      "path": "resources/item_sampling_ammunition_da.rpg",
+      "updated_at": "2026-04-20T18:19:33.841258+00:00"
+    },
+    {
+      "id": "feat_elaborate_scroll_esoterica__da_",
+      "name": "Elaborate Scroll Esoterica",
+      "path": "resources/feat_elaborate_scroll_esoterica_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_basic_thoughtform__da_",
+      "name": "Basic Thoughtform",
+      "path": "resources/feat_basic_thoughtform_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_bizarre_transformation__da_",
+      "name": "Bizarre Transformation",
+      "path": "resources/feat_bizarre_transformation_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "manifold_lives__da_",
+      "name": "Manifold Lives",
+      "path": "resources/spell_manifold_lives_da.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_mental_buffer__da_",
+      "name": "Mental Buffer",
+      "path": "resources/feat_mental_buffer_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_jelly_body__da_",
+      "name": "Jelly Body",
+      "path": "resources/feat_jelly_body_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "child_of_the_twin_village__da_",
+      "name": "Child of the Twin Village",
+      "path": "resources/background_child_of_the_twin_village_da.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "cinder_gaze__da_",
+      "name": "Cinder Gaze",
+      "path": "resources/spell_cinder_gaze_da.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "time_pocket__da_",
+      "name": "Time Pocket",
+      "path": "resources/spell_time_pocket_da.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_just_the_tool__da_",
+      "name": "Just the Tool",
+      "path": "resources/feat_just_the_tool_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "silent_bell__da_",
+      "name": "Silent Bell",
+      "path": "resources/item_silent_bell_da.rpg",
+      "updated_at": "2026-04-20T18:19:33.842662+00:00"
+    },
+    {
+      "id": "feat_warped_constriction__da_",
+      "name": "Warped Constriction",
+      "path": "resources/feat_warped_constriction_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "momentary_recovery__da_",
+      "name": "Momentary Recovery",
+      "path": "resources/spell_momentary_recovery_da.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_can_t_you_see__da_",
+      "name": "Can't You See?",
+      "path": "resources/feat_can_t_you_see?_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_dream_magic__da_",
+      "name": "Dream Magic",
+      "path": "resources/feat_dream_magic_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_whispering_steps__da_",
+      "name": "Whispering Steps",
+      "path": "resources/feat_whispering_steps_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "self_immolating_note__da_",
+      "name": "Self-Immolating Note",
+      "path": "resources/item_self_immolating_note_da.rpg",
+      "updated_at": "2026-04-20T18:19:33.841979+00:00"
+    },
+    {
+      "id": "foresee_the_path__da_",
+      "name": "Foresee the Path",
+      "path": "resources/spell_foresee_the_path_da.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_intense_implement__da_",
+      "name": "Intense Implement",
+      "path": "resources/feat_intense_implement_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_psi_strikes__da_",
+      "name": "Psi Strikes",
+      "path": "resources/feat_psi_strikes_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_petrified_skin__da_",
+      "name": "Petrified Skin",
+      "path": "resources/feat_petrified_skin_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "stone_of_unrivaled_skill__da_",
+      "name": "Stone of Unrivaled Skill",
+      "path": "resources/item_stone_of_unrivaled_skill_da.rpg",
+      "updated_at": "2026-04-20T18:19:33.843479+00:00"
+    },
+    {
+      "id": "k_h_w_s_echo__da_",
+      "name": "K.H.W.'s Echo",
+      "path": "resources/monster_k._h._w._s_echo_da.rpg",
+      "updated_at": "2026-04-15T14:13:03.110520"
+    },
+    {
+      "id": "feat_malleable_movement__da_",
+      "name": "Malleable Movement",
+      "path": "resources/feat_malleable_movement_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_inertial_barrier__da_",
+      "name": "Inertial Barrier",
+      "path": "resources/feat_inertial_barrier_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_no__da_",
+      "name": "No!!!",
+      "path": "resources/feat_no!!!_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "falling_sky__da_",
+      "name": "Falling Sky",
+      "path": "resources/spell_falling_sky_da.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_obscured_emergence__da_",
+      "name": "Obscured Emergence",
+      "path": "resources/feat_obscured_emergence_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_clone_risen__da_",
+      "name": "Clone-Risen",
+      "path": "resources/feat_clone_risen_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_thaumaturgic_ritualist__da_",
+      "name": "Thaumaturgic Ritualist",
+      "path": "resources/feat_thaumaturgic_ritualist_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_familiar__da_thaumaturge_",
+      "name": "Familiar",
+      "path": "resources/feat_familiar_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_wandering_thoughts__da_",
+      "name": "Wandering Thoughts",
+      "path": "resources/feat_wandering_thoughts_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_storming_breath__da_",
+      "name": "Storming Breath",
+      "path": "resources/feat_storming_breath_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_magical_knowledge__da_",
+      "name": "Magical Knowledge",
+      "path": "resources/feat_magical_knowledge_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_reflect_foe__da_",
+      "name": "Reflect Foe",
+      "path": "resources/feat_reflect_foe_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "path_of_least_resistance__da_",
+      "name": "Path of Least Resistance",
+      "path": "resources/spell_path_of_least_resistance_da.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_devil_s_eye__da_",
+      "name": "Devil's Eye",
+      "path": "resources/feat_devil_s_eye_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "psychic__da_",
+      "name": "Psychic",
+      "path": "resources/archetype_psychic_da.rpg",
+      "updated_at": "2026-04-20T18:20:02.406153+00:00"
+    },
+    {
+      "id": "conrasu_coin_arbiter__da_",
+      "name": "Conrasu Coin (Arbiter)",
+      "path": "resources/item_conrasu_coin_arbiter_da.rpg",
+      "updated_at": "2026-04-20T18:19:33.835119+00:00"
+    },
+    {
+      "id": "poltergeists_fury__da_",
+      "name": "Poltergeist's Fury",
+      "path": "resources/spell_poltergeist_s_fury_da.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "shaken_confidence__da_",
+      "name": "Shaken Confidence",
+      "path": "resources/spell_shaken_confidence_da.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_mirror_refuge__da_",
+      "name": "Mirror Refuge",
+      "path": "resources/feat_mirror_refuge_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_propulsive_leap__da_",
+      "name": "Propulsive Leap",
+      "path": "resources/feat_propulsive_leap_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_pact_of_infernal_prowess__da_",
+      "name": "Pact of Infernal Prowess",
+      "path": "resources/feat_pact_of_infernal_prowess_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "pactbinder__da_",
+      "name": "Pactbinder",
+      "path": "resources/archetype_pactbinder_da.rpg",
+      "updated_at": "2026-04-20T18:20:02.406153+00:00"
+    },
+    {
+      "id": "feat_sound_mirror__da_",
+      "name": "Sound Mirror",
+      "path": "resources/feat_sound_mirror_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_eerie_traces__da_",
+      "name": "Eerie Traces",
+      "path": "resources/feat_eerie_traces_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "pact_broker__da_",
+      "name": "Pact Broker",
+      "path": "resources/spell_pact_broker_da.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "living_vessel__da_",
+      "name": "Living Vessel",
+      "path": "resources/archetype_living_vessel_da.rpg",
+      "updated_at": "2026-04-20T18:20:02.406153+00:00"
+    },
+    {
+      "id": "feat_wolf_in_sheep_s_clothing__da_",
+      "name": "Wolf in Sheep's Clothing",
+      "path": "resources/feat_wolf_in_sheep_s_clothing_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "weaponize_secret__da_",
+      "name": "Weaponize Secret",
+      "path": "resources/spell_weaponize_secret_da.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "forbidden_thought__da_",
+      "name": "Forbidden Thought",
+      "path": "resources/spell_forbidden_thought_da.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_target_of_psychic_ire__da_",
+      "name": "Target of Psychic Ire",
+      "path": "resources/feat_target_of_psychic_ire_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "implement_of_destruction__da_",
+      "name": "Implement of Destruction",
+      "path": "resources/spell_implement_of_destruction_da.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_accursed_magic__da_",
+      "name": "Accursed Magic",
+      "path": "resources/feat_accursed_magic_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "cryolite_eye__da_",
+      "name": "Cryolite Eye",
+      "path": "resources/item_cryolite_eye_da.rpg",
+      "updated_at": "2026-04-20T18:19:33.835779+00:00"
+    },
+    {
+      "id": "sleepwalker__da_",
+      "name": "Sleepwalker",
+      "path": "resources/archetype_sleepwalker_da.rpg",
+      "updated_at": "2026-04-20T18:20:02.406153+00:00"
+    },
+    {
+      "id": "golden_goose__da_",
+      "name": "Golden Goose",
+      "path": "resources/item_golden_goose_da.rpg",
+      "updated_at": "2026-04-20T18:19:33.837423+00:00"
+    },
+    {
+      "id": "feat_turn_away_misfortune__da_",
+      "name": "Turn Away Misfortune",
+      "path": "resources/feat_turn_away_misfortune_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_skeptic_s_defense__da_",
+      "name": "Skeptic's Defense",
+      "path": "resources/feat_skeptic_s_defense_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_shared_dream__da_",
+      "name": "Shared Dream",
+      "path": "resources/feat_shared_dream_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "mind_smith__da_",
+      "name": "Mind Smith",
+      "path": "resources/archetype_mind_smith_da.rpg",
+      "updated_at": "2026-04-20T18:20:02.406153+00:00"
+    },
+    {
+      "id": "feat_thaumaturge_dedication__da_",
+      "name": "Thaumaturge Dedication",
+      "path": "resources/feat_thaumaturge_dedication_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_reverse_curse__da_",
+      "name": "Reverse Curse",
+      "path": "resources/feat_reverse_curse_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_pact_of_eldritch_eyes__da_",
+      "name": "Pact of Eldritch Eyes",
+      "path": "resources/feat_pact_of_eldritch_eyes_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "soft_landing__da_",
+      "name": "Soft Landing",
+      "path": "resources/spell_soft_landing_da.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_one_more_activation__da_",
+      "name": "One More Activation",
+      "path": "resources/feat_one_more_activation_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_unyielding_disguise__da_",
+      "name": "Unyielding Disguise",
+      "path": "resources/feat_unyielding_disguise_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_unlimited_demesne__da_",
+      "name": "Unlimited Demesne",
+      "path": "resources/feat_unlimited_demesne_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_pactbinder_dedication__da_",
+      "name": "Pactbinder Dedication",
+      "path": "resources/feat_pactbinder_dedication_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_exude_abyssal_corruption__da_",
+      "name": "Exude Abyssal Corruption",
+      "path": "resources/feat_exude_abyssal_corruption_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "tablet_of_chained_souls__da_",
+      "name": "Tablet of Chained Souls",
+      "path": "resources/item_tablet_of_chained_souls_da.rpg",
+      "updated_at": "2026-04-20T18:19:33.844164+00:00"
+    },
+    {
+      "id": "feat_ever_dreaming__da_",
+      "name": "Ever Dreaming",
+      "path": "resources/feat_ever_dreaming_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_scroll_esoterica__da_",
+      "name": "Scroll Esoterica",
+      "path": "resources/feat_scroll_esoterica_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_mind_projectiles__da_",
+      "name": "Mind Projectiles",
+      "path": "resources/feat_mind_projectiles_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_enervating_wail__da_",
+      "name": "Enervating Wail",
+      "path": "resources/feat_enervating_wail_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_chronomancer_s_secrets__da_",
+      "name": "Chronomancer's Secrets",
+      "path": "resources/feat_chronomancer_s_secrets_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "redistribute_potential__da_",
+      "name": "Redistribute Potential",
+      "path": "resources/spell_redistribute_potential_da.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "baleblood_draft__da_",
+      "name": "Baleblood Draft",
+      "path": "resources/item_baleblood_draft_da.rpg",
+      "updated_at": "2026-04-20T18:19:33.832118+00:00"
+    },
+    {
+      "id": "entropic_wheel__da_",
+      "name": "Entropic Wheel",
+      "path": "resources/spell_entropic_wheel_da.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_mental_static__da_",
+      "name": "Mental Static",
+      "path": "resources/feat_mental_static_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "parchment_of_secrets__da_",
+      "name": "Parchment of Secrets",
+      "path": "resources/item_parchment_of_secrets_da.rpg",
+      "updated_at": "2026-04-20T18:19:33.840350+00:00"
+    },
+    {
+      "id": "feat_living_vessel_dedication__da_",
+      "name": "Living Vessel Dedication",
+      "path": "resources/feat_living_vessel_dedication_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "moths_supper__da_",
+      "name": "Moth's Supper",
+      "path": "resources/spell_moth_s_supper_da.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "temporal_twin__da_",
+      "name": "Temporal Twin",
+      "path": "resources/spell_temporal_twin_da.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_sleepwalker_dedication__da_",
+      "name": "Sleepwalker Dedication",
+      "path": "resources/feat_sleepwalker_dedication_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_into_the_future__da_",
+      "name": "Into the Future",
+      "path": "resources/feat_into_the_future_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_twin_psyche__da_",
+      "name": "Twin Psyche",
+      "path": "resources/feat_twin_psyche_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "astral_rain__da_",
+      "name": "Astral Rain",
+      "path": "resources/spell_astral_rain_da.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "construct_mindscape__da_",
+      "name": "Construct Mindscape",
+      "path": "resources/spell_construct_mindscape_da.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_psychic_duelist_dedication__da_",
+      "name": "Psychic Duelist Dedication",
+      "path": "resources/feat_psychic_duelist_dedication_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "hoax_hunter_s_kit__da_",
+      "name": "Hoax-Hunter's Kit",
+      "path": "resources/item_hoax_hunter_s_kit_da.rpg",
+      "updated_at": "2026-04-20T18:19:33.838042+00:00"
+    },
+    {
+      "id": "return_the_favor__da_",
+      "name": "Return the Favor",
+      "path": "resources/spell_return_the_favor_da.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_mirror_risen__da_",
+      "name": "Mirror-Risen",
+      "path": "resources/feat_mirror_risen_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_automatic_writing__da_",
+      "name": "Automatic Writing",
+      "path": "resources/feat_automatic_writing_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_high_speed_regeneration__da_",
+      "name": "High-Speed Regeneration",
+      "path": "resources/feat_high_speed_regeneration_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_pact_of_the_final_breath__da_",
+      "name": "Pact of the Final Breath",
+      "path": "resources/feat_pact_of_the_final_breath_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_echo_of_the_fallen__da_",
+      "name": "Echo of the Fallen",
+      "path": "resources/feat_echo_of_the_fallen_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_resolute__da_",
+      "name": "Resolute",
+      "path": "resources/feat_resolute_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_ghostly_grasp__da_",
+      "name": "Ghostly Grasp",
+      "path": "resources/feat_ghostly_grasp_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_pact_of_draconic_fury__da_",
+      "name": "Pact of Draconic Fury",
+      "path": "resources/feat_pact_of_draconic_fury_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_runic_mind_smithing__da_",
+      "name": "Runic Mind Smithing",
+      "path": "resources/feat_runic_mind_smithing_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_thaumaturge_s_investiture__da_",
+      "name": "Thaumaturge's Investiture",
+      "path": "resources/feat_thaumaturge_s_investiture_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "vial_of_the_immortal_wellspring__da_",
+      "name": "Vial of the Immortal Wellspring",
+      "path": "resources/item_vial_of_the_immortal_wellspring_da.rpg",
+      "updated_at": "2026-04-20T18:19:33.844995+00:00"
+    },
+    {
+      "id": "frenzied_revelry__da_",
+      "name": "Frenzied Revelry",
+      "path": "resources/spell_frenzied_revelry_da.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "ring_of_sneering_charity__da_",
+      "name": "Ring of Sneering Charity",
+      "path": "resources/item_ring_of_sneering_charity_da.rpg",
+      "updated_at": "2026-04-20T18:19:33.840691+00:00"
+    },
+    {
+      "id": "wine_of_the_blood__da_",
+      "name": "Wine of the Blood",
+      "path": "resources/item_wine_of_the_blood_da.rpg",
+      "updated_at": "2026-04-20T18:19:33.845261+00:00"
+    },
+    {
+      "id": "compass_of_transpositional_awareness__da_",
+      "name": "Compass of Transpositional Awareness",
+      "path": "resources/item_compass_of_transpositional_awareness_da.rpg",
+      "updated_at": "2026-04-20T18:19:33.834603+00:00"
+    },
+    {
+      "id": "feat_time_mage_dedication__da_",
+      "name": "Time Mage Dedication",
+      "path": "resources/feat_time_mage_dedication_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_replicate__da_",
+      "name": "Replicate",
+      "path": "resources/feat_replicate_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_morphic_manipulation__da_",
+      "name": "Morphic Manipulation",
+      "path": "resources/feat_morphic_manipulation_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "bracing_tendrils__da_",
+      "name": "Bracing Tendrils",
+      "path": "resources/spell_bracing_tendrils_da.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_psychic_dedication__da_",
+      "name": "Psychic Dedication",
+      "path": "resources/feat_psychic_dedication_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_master_psychic_spellcasting__da_",
+      "name": "Master Psychic Spellcasting",
+      "path": "resources/feat_master_psychic_spellcasting_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_wonder_worker__da_",
+      "name": "Wonder Worker",
+      "path": "resources/feat_wonder_worker_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_psi_catastrophe__da_",
+      "name": "Psi Catastrophe",
+      "path": "resources/feat_psi_catastrophe_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "bottomless_purse__da_",
+      "name": "Bottomless Purse",
+      "path": "resources/item_bottomless_purse_da.rpg",
+      "updated_at": "2026-04-20T18:19:33.832836+00:00"
+    },
+    {
+      "id": "feat_muscle_mimicry__da_",
+      "name": "Muscle Mimicry",
+      "path": "resources/feat_muscle_mimicry_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "moonlit_ink__da_",
+      "name": "Moonlit Ink",
+      "path": "resources/item_moonlit_ink_da.rpg",
+      "updated_at": "2026-04-20T18:19:33.839793+00:00"
+    },
+    {
+      "id": "feat_sympathetic_vulnerabilities__da_",
+      "name": "Sympathetic Vulnerabilities",
+      "path": "resources/feat_sympathetic_vulnerabilities_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_torrential_backlash__da_",
+      "name": "Torrential Backlash",
+      "path": "resources/feat_torrential_backlash_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "the_morrowkin__da_",
+      "name": "The Morrowkin",
+      "path": "resources/monster_the_morrowkin_da.rpg",
+      "updated_at": "2026-04-15T14:13:03.110520"
+    },
+    {
+      "id": "feat_instructive_strike__da_",
+      "name": "Instructive Strike",
+      "path": "resources/feat_instructive_strike_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_cranial_detonation__da_",
+      "name": "Cranial Detonation",
+      "path": "resources/feat_cranial_detonation_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_enhanced_familiar__da_thaumaturge_",
+      "name": "Enhanced Familiar",
+      "path": "resources/feat_enhanced_familiar_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "hollow_heart__da_",
+      "name": "Hollow Heart",
+      "path": "resources/spell_hollow_heart_da.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_eerie_proclamation__da_",
+      "name": "Eerie Proclamation",
+      "path": "resources/feat_eerie_proclamation_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "imaginary_weapon__da_",
+      "name": "Imaginary Weapon",
+      "path": "resources/spell_imaginary_weapon_da.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "mindscape_door__da_",
+      "name": "Mindscape Door",
+      "path": "resources/spell_mindscape_door_da.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "vector_screen__da_",
+      "name": "Vector Screen",
+      "path": "resources/spell_vector_screen_da.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_crystal_healing__da_",
+      "name": "Crystal Healing",
+      "path": "resources/feat_crystal_healing_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "victory_cry__da_",
+      "name": "Victory Cry",
+      "path": "resources/spell_victory_cry_da.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_distant_wandering__da_",
+      "name": "Distant Wandering",
+      "path": "resources/feat_distant_wandering_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "da",
+      "name": "source_da",
+      "path": "resources/source_source_da.rpg",
+      "updated_at": "2026-03-23T01:11:35.851311"
+    },
+    {
+      "id": "feat_folk_dowsing__da_",
+      "name": "Folk Dowsing",
+      "path": "resources/feat_folk_dowsing_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_borrow_time__da_",
+      "name": "Borrow Time",
+      "path": "resources/feat_borrow_time_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_oneiric_influence__da_",
+      "name": "Oneiric Influence",
+      "path": "resources/feat_oneiric_influence_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_elysium_s_cadence__da_",
+      "name": "Elysium's Cadence",
+      "path": "resources/feat_elysium_s_cadence_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_become_thought__da_",
+      "name": "Become Thought",
+      "path": "resources/feat_become_thought_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_cryptic_spell__da_",
+      "name": "Cryptic Spell",
+      "path": "resources/feat_cryptic_spell_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_unlimited_potential__da_",
+      "name": "Unlimited Potential",
+      "path": "resources/feat_unlimited_potential_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_mind_shards__da_",
+      "name": "Mind Shards",
+      "path": "resources/feat_mind_shards_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "shatter_mind__da_",
+      "name": "Shatter Mind",
+      "path": "resources/spell_shatter_mind_da.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "euphoric_renewal__da_",
+      "name": "Euphoric Renewal",
+      "path": "resources/spell_euphoric_renewal_da.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_two_truths__da_",
+      "name": "Two Truths",
+      "path": "resources/feat_two_truths_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_thaumaturge_s_demesne__da_",
+      "name": "Thaumaturge's Demesne",
+      "path": "resources/feat_thaumaturge_s_demesne_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_future_spell_learning__da_",
+      "name": "Future Spell Learning",
+      "path": "resources/feat_future_spell_learning_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "suspended_retribution__da_",
+      "name": "Suspended Retribution",
+      "path": "resources/spell_suspended_retribution_da.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "false_bottomed_mug__da_",
+      "name": "False-Bottomed Mug",
+      "path": "resources/item_false_bottomed_mug_da.rpg",
+      "updated_at": "2026-04-20T18:19:33.836282+00:00"
+    },
+    {
+      "id": "feat_warp_space__da_",
+      "name": "Warp Space",
+      "path": "resources/feat_warp_space_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "book_of_lost_days__da_",
+      "name": "Book of Lost Days",
+      "path": "resources/item_book_of_lost_days_da.rpg",
+      "updated_at": "2026-04-20T18:19:33.832565+00:00"
+    },
+    {
+      "id": "etheric_shards__da_",
+      "name": "Etheric Shards",
+      "path": "resources/spell_etheric_shards_da.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "mistranslator_s_draft__da_",
+      "name": "Mistranslator's Draft",
+      "path": "resources/item_mistranslator_s_draft_da.rpg",
+      "updated_at": "2026-04-20T18:19:33.839576+00:00"
+    },
+    {
+      "id": "purifying_veil__da_",
+      "name": "Purifying Veil",
+      "path": "resources/spell_purifying_veil_da.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_esoteric_warden__da_",
+      "name": "Esoteric Warden",
+      "path": "resources/feat_esoteric_warden_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_sociable_vow__da_",
+      "name": "Sociable Vow",
+      "path": "resources/feat_sociable_vow_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_alter_ego_dedication__da_",
+      "name": "Alter Ego Dedication",
+      "path": "resources/feat_alter_ego_dedication_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "ghostly_shift__da_",
+      "name": "Ghostly Shift",
+      "path": "resources/spell_ghostly_shift_da.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "contagious_idea__da_",
+      "name": "Contagious Idea",
+      "path": "resources/spell_contagious_idea_da.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "thaumaturge__da_",
+      "name": "Thaumaturge",
+      "path": "resources/archetype_thaumaturge_da.rpg",
+      "updated_at": "2026-04-20T18:20:02.406153+00:00"
+    },
+    {
+      "id": "feat_metallic_envisionment__da_",
+      "name": "Metallic Envisionment",
+      "path": "resources/feat_metallic_envisionment_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_dream_guise__da_",
+      "name": "Dream Guise",
+      "path": "resources/feat_dream_guise_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_grand_talisman_esoterica__da_",
+      "name": "Grand Talisman Esoterica",
+      "path": "resources/feat_grand_talisman_esoterica_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_bone_spikes__da_",
+      "name": "Bone Spikes",
+      "path": "resources/feat_bone_spikes_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_malleable_form__da_",
+      "name": "Malleable Form",
+      "path": "resources/feat_malleable_form_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_psi_development__da_",
+      "name": "Psi Development",
+      "path": "resources/feat_psi_development_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "psychic_duelist__da_",
+      "name": "Psychic Duelist",
+      "path": "resources/archetype_psychic_duelist_da.rpg",
+      "updated_at": "2026-04-20T18:20:02.406153+00:00"
+    },
+    {
+      "id": "feat_fake_it_till_you_make_it__da_",
+      "name": "Fake It Till You Make It",
+      "path": "resources/feat_fake_it_till_you_make_it_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_elaborate_talisman_esoterica__da_",
+      "name": "Elaborate Talisman Esoterica",
+      "path": "resources/feat_elaborate_talisman_esoterica_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_diverse_lore__da_",
+      "name": "Diverse Lore",
+      "path": "resources/feat_diverse_lore_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_strain_mind__da_",
+      "name": "Strain Mind",
+      "path": "resources/feat_strain_mind_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "reflection__da_",
+      "name": "Reflection",
+      "path": "resources/heritage_reflection_da.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "feat_impose_order__da_",
+      "name": "Impose Order",
+      "path": "resources/feat_impose_order_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_chronocognizance__da_",
+      "name": "Chronocognizance",
+      "path": "resources/feat_chronocognizance_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_conscious_spell_specialization__da_",
+      "name": "Conscious Spell Specialization",
+      "path": "resources/feat_conscious_spell_specialization_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_mind_smith_dedication__da_",
+      "name": "Mind Smith Dedication",
+      "path": "resources/feat_mind_smith_dedication_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_emotional_surge__da_",
+      "name": "Emotional Surge",
+      "path": "resources/feat_emotional_surge_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_swap_reflections__da_",
+      "name": "Swap Reflections",
+      "path": "resources/feat_swap_reflections_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "phase_bolt__da_",
+      "name": "Phase Bolt",
+      "path": "resources/spell_phase_bolt_da.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_consume_energy__da_",
+      "name": "Consume Energy",
+      "path": "resources/feat_consume_energy_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "traitor_s_ring__da_",
+      "name": "Traitor's Ring",
+      "path": "resources/item_traitor_s_ring_da.rpg",
+      "updated_at": "2026-04-20T18:19:33.844654+00:00"
+    },
+    {
+      "id": "curse_maelstrom__da_",
+      "name": "Curse Maelstrom",
+      "path": "resources/archetype_curse_maelstrom_da.rpg",
+      "updated_at": "2026-04-20T18:20:02.406153+00:00"
+    },
+    {
+      "id": "society_portrait__da_",
+      "name": "Society Portrait",
+      "path": "resources/item_society_portrait_da.rpg",
+      "updated_at": "2026-04-20T18:19:33.843130+00:00"
+    },
+    {
+      "id": "feat_instigate_psychic_duel__da_",
+      "name": "Instigate Psychic Duel",
+      "path": "resources/feat_instigate_psychic_duel_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "stagnate_time__da_",
+      "name": "Stagnate Time",
+      "path": "resources/spell_stagnate_time_da.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "behold_the_weave__da_",
+      "name": "Behold the Weave",
+      "path": "resources/spell_behold_the_weave_da.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "shadow_spy__da_",
+      "name": "Shadow Spy",
+      "path": "resources/spell_shadow_spy_da.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_implement_initiate__da_",
+      "name": "Implement Initiate",
+      "path": "resources/feat_implement_initiate_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_shared_warding__da_",
+      "name": "Shared Warding",
+      "path": "resources/feat_shared_warding_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_supreme_psychic_center__da_",
+      "name": "Supreme Psychic Center",
+      "path": "resources/feat_supreme_psychic_center_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "sibling_s_coin__da_",
+      "name": "Sibling's Coin",
+      "path": "resources/item_sibling_s_coin_da.rpg",
+      "updated_at": "2026-04-20T18:19:33.842280+00:00"
+    },
+    {
+      "id": "feat_chromotherapy__da_",
+      "name": "Chromotherapy",
+      "path": "resources/feat_chromotherapy_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_ward_slumber__da_",
+      "name": "Ward Slumber",
+      "path": "resources/feat_ward_slumber_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_sink_and_swim__da_",
+      "name": "Sink and Swim",
+      "path": "resources/feat_sink_and_swim_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_know_it_all__da_thaumaturge_",
+      "name": "Know-It-All",
+      "path": "resources/feat_know_it_all_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_morph_risen__da_",
+      "name": "Morph-Risen",
+      "path": "resources/feat_morph_risen_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_thoughtform_summoning__da_",
+      "name": "Thoughtform Summoning",
+      "path": "resources/feat_thoughtform_summoning_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_greater_awakened_power__da_",
+      "name": "Greater Awakened Power",
+      "path": "resources/feat_greater_awakened_power_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_esoteric_reflexes__da_",
+      "name": "Esoteric Reflexes",
+      "path": "resources/feat_esoteric_reflexes_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "inevitable_destination__da_",
+      "name": "Inevitable Destination",
+      "path": "resources/spell_inevitable_destination_da.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_superimpose_time_duplicates__da_",
+      "name": "Superimpose Time Duplicates",
+      "path": "resources/feat_superimpose_time_duplicates_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_ghost_blade__da_",
+      "name": "Ghost Blade",
+      "path": "resources/feat_ghost_blade_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_unnerving_expansion__da_",
+      "name": "Unnerving Expansion",
+      "path": "resources/feat_unnerving_expansion_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_curse_maelstrom_dedication__da_",
+      "name": "Curse Maelstrom Dedication",
+      "path": "resources/feat_curse_maelstrom_dedication_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_intensify_investiture__da_",
+      "name": "Intensify Investiture",
+      "path": "resources/feat_intensify_investiture_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_warped_reflection__da_",
+      "name": "Warped Reflection",
+      "path": "resources/feat_warped_reflection_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_guide_the_timeline__da_",
+      "name": "Guide the Timeline",
+      "path": "resources/feat_guide_the_timeline_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "thermal_stasis__da_",
+      "name": "Thermal Stasis",
+      "path": "resources/spell_thermal_stasis_da.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "bilocation__da_",
+      "name": "Bilocation",
+      "path": "resources/spell_bilocation_da.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "dog_bone_knife__da_",
+      "name": "Dog-Bone Knife",
+      "path": "resources/item_dog_bone_knife_da.rpg",
+      "updated_at": "2026-04-20T18:19:33.836100+00:00"
+    },
+    {
+      "id": "feat_awakened_power__da_",
+      "name": "Awakened Power",
+      "path": "resources/feat_awakened_power_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "loose_times_arrow__da_",
+      "name": "Loose Time's Arrow",
+      "path": "resources/spell_loose_time_s_arrow_da.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_in_plain_sight__da_",
+      "name": "In Plain Sight",
+      "path": "resources/feat_in_plain_sight_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "focusing_hum__da_",
+      "name": "Focusing Hum",
+      "path": "resources/spell_focusing_hum_da.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "warp_step__da_",
+      "name": "Warp Step",
+      "path": "resources/spell_warp_step_da.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "waking_dream__da_",
+      "name": "Waking Dream",
+      "path": "resources/spell_waking_dream_da.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_ammunition_thaumaturgy__da_",
+      "name": "Ammunition Thaumaturgy",
+      "path": "resources/feat_ammunition_thaumaturgy_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_signature_spell_expansion__da_",
+      "name": "Signature Spell Expansion",
+      "path": "resources/feat_signature_spell_expansion_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_sacral_lord__da_",
+      "name": "Sacral Lord",
+      "path": "resources/feat_sacral_lord_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "tesseract_tunnel__da_",
+      "name": "Tesseract Tunnel",
+      "path": "resources/spell_tesseract_tunnel_da.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "membership_cords__da_",
+      "name": "Membership Cords",
+      "path": "resources/item_membership_cords_da.rpg",
+      "updated_at": "2026-04-20T18:19:33.839381+00:00"
+    },
+    {
+      "id": "feat_vessel_s_form__da_",
+      "name": "Vessel's Form",
+      "path": "resources/feat_vessel_s_form_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "alter_ego__da_",
+      "name": "Alter Ego",
+      "path": "resources/archetype_alter_ego_da.rpg",
+      "updated_at": "2026-04-20T18:20:02.406153+00:00"
+    },
+    {
+      "id": "time_skip__da_",
+      "name": "Time Skip",
+      "path": "resources/spell_time_skip_da.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "chaos_collar__da_",
+      "name": "Chaos Collar",
+      "path": "resources/item_chaos_collar_da.rpg",
+      "updated_at": "2026-04-20T18:19:33.833473+00:00"
+    },
+    {
+      "id": "feat_tap_vitality__da_",
+      "name": "Tap Vitality",
+      "path": "resources/feat_tap_vitality_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "distortion_lens__da_",
+      "name": "Distortion Lens",
+      "path": "resources/spell_distortion_lens_da.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "reborn_soul__da_",
+      "name": "Reborn Soul",
+      "path": "resources/background_reborn_soul_da.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "conrasu_coin_bythos__da_",
+      "name": "Conrasu Coin (Bythos)",
+      "path": "resources/item_conrasu_coin_bythos_da.rpg",
+      "updated_at": "2026-04-20T18:19:33.835514+00:00"
+    },
+    {
+      "id": "feat_astral_tether__da_",
+      "name": "Astral Tether",
+      "path": "resources/feat_astral_tether_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_mental_forge__da_",
+      "name": "Mental Forge",
+      "path": "resources/feat_mental_forge_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_ubiquitous_weakness__da_",
+      "name": "Ubiquitous Weakness",
+      "path": "resources/feat_ubiquitous_weakness_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "telekinetic_bombardment__da_",
+      "name": "Telekinetic Bombardment",
+      "path": "resources/spell_telekinetic_bombardment_da.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_paired_link__da_",
+      "name": "Paired Link",
+      "path": "resources/feat_paired_link_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "lost_ember__da_",
+      "name": "Lost Ember",
+      "path": "resources/item_lost_ember_da.rpg",
+      "updated_at": "2026-04-20T18:19:33.839199+00:00"
+    },
+    {
+      "id": "feat_familiar_oddities__da_",
+      "name": "Familiar Oddities",
+      "path": "resources/feat_familiar_oddities_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_thoughtsense__da_",
+      "name": "Thoughtsense",
+      "path": "resources/feat_thoughtsense_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "calamity_glass__da_",
+      "name": "Calamity Glass",
+      "path": "resources/item_calamity_glass_da.rpg",
+      "updated_at": "2026-04-20T18:19:33.833184+00:00"
+    },
+    {
+      "id": "feat_lingering_chill__da_",
+      "name": "Lingering Chill",
+      "path": "resources/feat_lingering_chill_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "taleteller_s_ring__da_",
+      "name": "Taleteller's Ring",
+      "path": "resources/item_taleteller_s_ring_da.rpg",
+      "updated_at": "2026-04-20T18:19:33.844437+00:00"
+    },
+    {
+      "id": "feat_forgotten_presence__da_",
+      "name": "Forgotten Presence",
+      "path": "resources/feat_forgotten_presence_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_foreseen_failure__da_",
+      "name": "Foreseen Failure",
+      "path": "resources/feat_foreseen_failure_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "string_of_fate__da_",
+      "name": "String of Fate",
+      "path": "resources/spell_string_of_fate_da.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "glittering_scarab__da_",
+      "name": "Glittering Scarab",
+      "path": "resources/item_glittering_scarab_da.rpg",
+      "updated_at": "2026-04-20T18:19:33.837082+00:00"
+    },
+    {
+      "id": "feat_titan_swing__da_",
+      "name": "Titan Swing",
+      "path": "resources/feat_titan_swing_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_waking_dream__da_",
+      "name": "Waking Dream",
+      "path": "resources/feat_waking_dream_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_remove_presence__da_",
+      "name": "Remove Presence",
+      "path": "resources/feat_remove_presence_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_scroll_thaumaturgy__da_",
+      "name": "Scroll Thaumaturgy",
+      "path": "resources/feat_scroll_thaumaturgy_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_fey_life__da_",
+      "name": "Fey Life",
+      "path": "resources/feat_fey_life_da.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    }
+  ]
+}

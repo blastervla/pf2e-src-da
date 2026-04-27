@@ -1,0 +1,14 @@
+{
+  "pack": {
+    "key": "pf2e-src-da",
+    "title": "PF2e Source: Dark Archive",
+    "description": "PF2e content pack for source Dark Archive.",
+    "sources": [
+      "da"
+    ]
+  },
+  "counts": {
+    "resource_instances": 367,
+    "source_instances": 1
+  }
+}
